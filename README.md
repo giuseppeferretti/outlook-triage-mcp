@@ -132,7 +132,7 @@ The test suite requires **no Microsoft account**: classification and rule-idempo
 
 ### Provenance
 
-This server was extracted from a **production Microsoft 365 automation system** — a daily-briefing robot and idempotent inbox-rule provisioner that runs every morning for a real controllership workflow. The battle-tested parts were kept (device-code auth with token cache, Graph retry/backoff, write-free classification, converge-don't-duplicate rule provisioning) and the client-specific heuristics were genericized into configurable keyword lists. Case study at [iterlabs.com.br](https://iterlabs.com.br).
+This server was extracted from a **production Microsoft 365 automation system** — a daily-briefing robot and idempotent inbox-rule provisioner that runs every morning for a real controllership workflow. The battle-tested parts were kept (device-code auth with token cache, Graph retry/backoff, write-free classification, converge-don't-duplicate rule provisioning) and the client-specific heuristics were genericized into configurable keyword lists. Case study at [portfolio.iterlabs.com.br](https://portfolio.iterlabs.com.br).
 
 ---
 
@@ -169,7 +169,7 @@ Testes: `pytest` roda 100% offline (fixtures JSON + Graph falso + smoke test MCP
 
 ### Origem
 
-Extraído de um sistema de automação Microsoft 365 **em produção** (robô de briefing diário + provisionamento idempotente de regras), com as heurísticas do cliente genericizadas em listas configuráveis. Case em [iterlabs.com.br](https://iterlabs.com.br).
+Extraído de um sistema de automação Microsoft 365 **em produção** (robô de briefing diário + provisionamento idempotente de regras), com as heurísticas do cliente genericizadas em listas configuráveis. Case em [portfolio.iterlabs.com.br](https://portfolio.iterlabs.com.br).
 
 ---
 
